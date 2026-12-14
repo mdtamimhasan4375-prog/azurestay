@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hotels & resorts, booked beautifully — AzureStay</title><meta name="description" content="AzureStay — hand-picked hotels and resorts with transparent prices, free cancellation and instant confirmation.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌊</text></svg>">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="site"><div class="wrap nav"><a class="logo" href="index.html">Azure<span>Stay</span></a>
+<nav id="mainNav"><a href="hotels.html">Hotels</a><a href="destinations.html">Destinations</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
+<div class="nav-actions"><a class="icon-btn" href="dashboard.html#saved" title="Saved hotels">♥<sup id="wishCount">0</sup></a>
+<button class="icon-btn" id="themeBtn" title="Toggle dark mode">🌙</button>
+<a class="btn small" id="authBtn" href="login.html">Log in</a>
+<button class="icon-btn burger" id="burger" aria-label="Menu">☰</button></div></div></header>
+<main>
+<div class="hero"><img class="bg" src="images/hero-resort.jpg" alt="Aerial view of a resort with turquoise pools among tropical gardens">
+<div class="wrap hero-inner"><div class="eyebrow">2,400+ hand-picked hotels · 120+ destinations</div>
+<h1>Wake up<br>somewhere wonderful.</h1>
+<p>Beach resorts, city landmarks and mountain lodges — every AzureStay property is inspected by our team, priced transparently and bookable in under two minutes.</p></div></div>
+<div class="wrap"><form class="searchbar" id="searchForm">
+<div class="field"><label>Destination or hotel</label><input id="sWhere" placeholder="Try Bali, Dubai, Alps…"></div>
+<div class="field"><label>Check-in</label><input id="sIn" type="date"></div>
+<div class="field"><label>Check-out</label><input id="sOut" type="date"></div>
+<div class="field"><label>Guests</label><select id="sGuests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+<button class="btn" type="submit" style="align-self:end">Search hotels</button></form></div>
+<section class="block"><div class="wrap"><div class="eyebrow accent">Guest favourites</div>
+<h2 class="title">Top-rated stays this season</h2><p class="sub">Scored by verified guests after checkout. Prices include taxes shown at booking — no surprises at the front desk.</p>
+<div class="grid" id="featured"></div>
+<div style="text-align:center;margin-top:34px"><a class="btn ghost" href="hotels.html">Browse all hotels →</a></div>
+<div class="stats"><div class="stat"><b>1.8M+</b>Stays booked</div><div class="stat"><b>9.2 / 10</b>Average guest score</div><div class="stat"><b>120+</b>Destinations</div><div class="stat"><b>24/7</b>Guest support</div></div>
+</div></section>
+<section class="block alt"><div class="wrap"><div class="eyebrow accent">Where to next?</div>
+<h2 class="title">Destinations guests love</h2><p class="sub">From palm-lined shores to snow-dusted lodges — find the stay that fits the trip.</p>
+<div class="dest-grid">
+<a class="dest" href="hotels.html?q=Bali"><img src="images/beach-resort.jpg" alt="Palm-lined beach in Bali"><div class="lbl"><h3>Bali, Indonesia</h3><span>Resorts from $118 / night</span></div></a>
+<a class="dest" href="hotels.html?q=Dubai"><img src="images/infinity.jpg" alt="Rooftop infinity pool at sunset in Dubai"><div class="lbl"><h3>Dubai, UAE</h3><span>Skyline hotels from $164 / night</span></div></a>
+<a class="dest" href="hotels.html?q=Zermatt"><img src="images/mountain.jpg" alt="Snow-covered alpine lodge in Zermatt"><div class="lbl"><h3>Zermatt, Switzerland</h3><span>Lodges from $289 / night</span></div></a>
+<a class="dest" href="hotels.html?q=Maldives"><img src="images/palm-coast.jpg" alt="Turquoise lagoon and palm coast in the Maldives"><div class="lbl"><h3>Maldives</h3><span>Island resorts from $342 / night</span></div></a>
+</div></div></section>
+<section class="block"><div class="wrap"><div class="eyebrow accent">Why AzureStay</div>
+<h2 class="title">Booking, without the fine-print games</h2><p class="sub">The total you see is the total you pay — and plans can change without penalty on most rooms.</p>
+<div class="why">
+<div class="item"><div class="ic">✓</div><h3>Transparent totals</h3><p>Taxes, resort fees and breakfast are itemised before you confirm. The price at checkout is the price at check-in.</p></div>
+<div class="item"><div class="ic">↩</div><h3>Free cancellation</h3><p>Most rooms cancel free of charge until 48 hours before check-in, with refunds processed within 5 business days.</p></div>
+<div class="item"><div class="ic">★</div><h3>Inspected properties</h3><p>Our local teams stay anonymously at every listed hotel each year and re-check rooms, service and cleanliness.</p></div>
+<div class="item"><div class="ic">☎</div><h3>Humans, 24/7</h3><p>Late flight, early check-in, a cot for the baby — message us any time and a real person replies within minutes.</p></div>
+</div>
+<div class="split"><img src="images/spa.jpg" alt="Guests enjoying a spa treatment at an AzureStay resort">
+<div><div class="eyebrow accent">AzureStay Circle</div><h2 class="title" style="font-size:2rem">Members save 15% on every stay</h2>
+<p class="sub">Join free and use code <strong>AZURE15</strong> at checkout for 15% off, plus late checkout and room upgrades whenever available.</p>
+<a class="btn" href="signup.html">Join AzureStay Circle</a></div></div>
+</div></section>
+<section class="block alt"><div class="wrap"><div class="eyebrow accent">Guest reviews</div>
+<h2 class="title">Slept well, said so</h2><p class="sub">412,000+ verified reviews from guests who completed their stay.</p>
+<div class="grid">
+<div class="review"><div class="stars">★★★★★</div><p>"The Azure Bay photos undersold it. Breakfast on the terrace, staff remembered our names by day two, and checkout took ninety seconds."</p><div class="who"><strong>Amelia R.</strong> · Azure Bay Resort, Bali</div></div>
+<div class="review"><div class="stars">★★★★★</div><p>"Booked at midnight after a cancelled flight. Confirmation was instant, the hotel had our room ready at 1am, price exactly as shown."</p><div class="who"><strong>Daniel K.</strong> · Skyline Grand, Dubai</div></div>
+<div class="review"><div class="stars">★★★★★</div><p>"Free cancellation saved us when our plans shifted — refund landed in three days, no phone call needed. This is how booking should work."</p><div class="who"><strong>Priya S.</strong> · Alpine Crown Lodge, Zermatt</div></div>
+</div>
+<div class="cta"><div><h2>Get member prices first</h2><p>Join 640,000 travellers receiving our Sunday stay letter — new openings, flash sales, zero spam.</p></div>
+<form class="news-form"><input type="email" placeholder="Your email address" aria-label="Email"><button class="btn" type="submit">Join free</button></form></div>
+</div></section></main>
+<footer class="site"><div class="wrap"><div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff">Azure<span>Stay</span></a><p>Hand-picked hotels and resorts in 120+ destinations, with transparent prices and free cancellation on most rooms.</p><p>📍 42 Marina Boulevard, Level 8<br>✉ stay@azurestay.com<br>☎ +1 (555) 019-7742</p></div>
+<div><h4>Stays</h4><a href="hotels.html">All hotels</a><a href="destinations.html">Destinations</a><a href="hotel.html?id=azure-bay">Azure Bay Resort</a><a href="hotel.html?id=alpine">Alpine Crown Lodge</a><a href="hotel.html?id=skyline">Skyline Grand</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="signup.html">Create account</a></div>
+<div><h4>Your account</h4><a href="dashboard.html">My bookings</a><a href="dashboard.html#saved">Saved hotels</a><a href="login.html">Log in</a><a href="forgot.html">Reset password</a></div>
+</div><div class="copy"><span>© 2026 AzureStay Hospitality Group. All rights reserved.</span><span>Best-rate promise · Free cancellation on most rooms</span></div></div></footer>
+<div class="modal-bg" id="modalBg"><div class="modal" id="modalBody"></div></div>
+<script src="script.js"></script></body></html>
